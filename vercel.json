@@ -4,12 +4,12 @@
   "redirects": [
     {
       "source": "/prueba",
-      "destination": "https://www.google.com",
+      "destination": "https://es.wikipedia.org",
       "permanent": false
     },
     {
       "source": "/prueba/",
-      "destination": "https://www.google.com",
+      "destination": "https://es.wikipedia.org",
       "permanent": false
     }
   ],
