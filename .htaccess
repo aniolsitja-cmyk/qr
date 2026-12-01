@@ -1,0 +1,7 @@
+RewriteEngine On
+Options -Indexes
+<IfModule mod_headers.c>
+Header set Cache-Control "no-store"
+</IfModule>
+RewriteRule ^prueba/?$ https://www.google.com [R=302,L,NE]
+ErrorDocument 404 /404.html
